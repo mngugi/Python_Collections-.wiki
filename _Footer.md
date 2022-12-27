@@ -1,0 +1,10 @@
+**ClassesandObjects.py**
+This code defines a class called Football with four methods: **Gkeeper(), Defenders(), Midfielders(), and Strikers()**. The **Gkeeper(**) method prints a message and sets the value of the Effort field to 10. The Defenders method checks the value of the Effort field and prints a message based on its value. The Midfielders and Strikers methods also check the values of their respective fields and print messages based on those values.
+
+The main function creates an object of the Football class and calls its methods. The **if __name__ == "__main__"** block is used to specify that the main function should be executed when the script is run directly, rather than when it is imported by another script.
+
+To run this script, you can use the python command followed by the name of the script file:
+
+
+python football.py
+This will create an object of the Football class, call its methods, and print the messages that are produced by those methods.
