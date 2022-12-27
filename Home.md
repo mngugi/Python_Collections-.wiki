@@ -5,3 +5,17 @@ Purpose : this is a classes and objects in python
 Other than functions Python is an Object Oriented Language.In Python everything is
 an object both in properties and methods. 
 
+This code defines a class called Football with four methods: Gkeeper, Defenders, Midfielders, and Strikers. The Gkeeper method prints a message and sets the value of the Effort field to 3. The Defenders method checks the value of the Effort field and prints a message based on its value. The Midfielders and Strikers methods also check the values of their respective fields and print messages based on those values.
+
+To create an object of this class, you can use the Football class name followed by parentheses and assign the result to a variable, like this:
+
+Copy code
+soccer = Football()
+You can then call the object's methods by using the dot notation and passing the object as the first argument to the method. For example:
+
+Copy code
+soccer.Gkeeper()
+This will call the Gkeeper method on the soccer object and execute the code inside the method.
+
+The self keyword is used to refer to the current object within the class methods. It is equivalent to this in Java. When you call a method on an object, the object is automatically passed as the first argument to the method, so you don't need to specify it explicitly.
+
