@@ -10,16 +10,16 @@ The Fraction class has a number of useful methods that you can use to perform op
 For example, you can add two fractions like this:
 
 
-```**f1 = Fraction(1, 2)**```
-```**f2 = Fraction(3, 4)**```
-```**f3 = f1 + f2**```
-```**print(f3)  # prints 7/4**```
+```f1 = Fraction(1, 2)```
+```f2 = Fraction(3, 4)```
+```f3 = f1 + f2```
+```print(f3)  # prints 7/4```
 ``
 You can also use the Fraction class to convert a decimal number to a fraction. For example:
 
 
-**f = Fraction.from_float(0.25)**
-**print(f)  # prints 1/4**
+`f = Fraction.from_float(0.25)`
+`print(f)  # prints 1/4`
 
 
 
