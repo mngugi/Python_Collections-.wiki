@@ -9,10 +9,10 @@ This code defines a class called Football with four methods: Gkeeper, Defenders,
 
 To create an object of this class, you can use the Football class name followed by parentheses and assign the result to a variable, like this:
 
-#soccer = Football()
+**soccer = Football()**
 You can then call the object's methods by using the dot notation and passing the object as the first argument to the method. For example:
 
-#soccer.Gkeeper()
+**soccer.Gkeeper()**
 This will call the Gkeeper method on the soccer object and execute the code inside the method.
 
 The self keyword is used to refer to the current object within the class methods. It is equivalent to this in Java. When you call a method on an object, the object is automatically passed as the first argument to the method, so you don't need to specify it explicitly.
