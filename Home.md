@@ -1,11 +1,12 @@
 # Classes in Python
 
 Author : Mwangi
-Purpose : this is a classes and objects in python 
-Other than functions Python is an Object Oriented Language.In Python everything is
-an object both in properties and methods. 
+Purpose : this is  classes and objects in python 
+Other than functions Python is an Object Oriented Language.In Python everything is an object both in properties and methods. 
 
-This code defines a class called Football with four methods: Gkeeper, Defenders, Midfielders, and Strikers. The Gkeeper method prints a message and sets the value of the Effort field to 3. The Defenders method checks the value of the Effort field and prints a message based on its value. The Midfielders and Strikers methods also check the values of their respective fields and print messages based on those values.
+**ClassesObjetcs.py**
+
+This code defines a class called Football with four methods: **Gkeeper(), Defenders(), Midfielders(),** and **Strikers**. The **Gkeeper()** method prints a message and sets the value of the Effort field to 3. The Defenders method checks the value of the Effort field and prints a message based on its value. The Midfielders and Strikers methods also check the values of their respective fields and print messages based on those values.
 
 To create an object of this class, you can use the Football class name followed by parentheses and assign the result to a variable, like this:
 
