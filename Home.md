@@ -1,4 +1,4 @@
-# SimpleFraction.py
+## SimpleFraction.py
 
 This code imports the Fraction class from the fractions module and creates a new Fraction object with a numerator of 5 and a denominator of 10. The Fraction class is a built-in Python class that represents fractions.
 
