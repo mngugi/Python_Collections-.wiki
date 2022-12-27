@@ -1,3 +1,25 @@
+# SimpleFraction.py
+
+This code imports the Fraction class from the fractions module and creates a new Fraction object with a numerator of 5 and a denominator of 10. The Fraction class is a built-in Python class that represents fractions.
+
+When you run this code, it will print the fraction as a string, like this:
+
+**Printed answer is : 1/2**
+The Fraction class has a number of useful methods that you can use to perform operations on fractions, such as addition, subtraction, multiplication, and division. For example, you can add two fractions like this:
+
+
+**f1 = Fraction(1, 2)**
+**f2 = Fraction(3, 4)**
+**f3 = f1 + f2**
+**print(f3)  # prints 7/4**
+You can also use the Fraction class to convert a decimal number to a fraction. For example:
+
+
+**f = Fraction.from_float(0.25)**
+**print(f)  # prints 1/4**
+
+
+
 # # Classes in Python
 
 Author : Mwangi
