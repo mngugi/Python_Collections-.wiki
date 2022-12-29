@@ -4,7 +4,7 @@ This code imports the Fraction class from the fractions module and creates a new
 
 When you run this code, it will print the fraction as a string, like this:
 
-**Printed answer is : `1/2`
+`Printed answer is : `1/2``
 The Fraction class has a number of useful methods that you can use to perform operations on fractions, such as addition, subtraction, multiplication, and division. 
 
 For example, you can add two fractions like this:
