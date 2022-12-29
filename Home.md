@@ -38,6 +38,49 @@ Purpose : this is  classes and objects in python
 Other than functions Python is an Object Oriented Language.In Python everything is an object both in properties and methods. 
 
 ##  **ClassesObjetcs.py**
+**Code:**
+```python
+
+
+# -*- coding: utf-8 -*-
+""" 
+Author : Mwangi
+Purpose : this is a classes and objects in python  
+"""
+class Football:
+    Effort = 10
+
+    def Gkeeper(self):
+        print("Makes saves")
+        self.Effort = 3
+        
+
+    def Defenders(self):
+        if self.Effort >= 4:
+            print("Good defending")
+        else:
+                print("Not good enough add a defensive midfielder")
+
+    def Midfielders(self):
+        if self.Midfielders >= 5:
+            print("Team is 65% complete")
+        else:
+                 print("Add 2 good strikers")
+
+    def Strikers(self):
+        if self.Strikers >= 7: 
+            print("That is a very good team")
+
+
+    soccer = Football()
+
+    soccer.Gkeeper()
+    soccer.Defenders()
+    soccer.Midfielders()
+    soccer.Strikers()
+
+
+```
 
 This code defines a class called Football with four methods: `Gkeeper(), Defenders(), Midfielders(),` and `Strikers()`. The `Gkeeper()` method prints a message and sets the value of the Effort field to 3. The Defenders method checks the value of the Effort field and prints a message based on its value. The Midfielders and Strikers methods also check the values of their respective fields and print messages based on those values.
 
