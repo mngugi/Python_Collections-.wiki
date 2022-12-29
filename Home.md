@@ -1,7 +1,7 @@
 ## appendlist.py
 This code defines an empty list called "empty", and then uses the `append()` method to add several different data types to the list. The `append()` method adds an element to the end of a list.
 
-The first element that is added is an ``integer (21`)`, the second element is a `float (50.0889)`, the third element is a `double (2.0)`, and the fourth element is a `string ('Stingo')`.
+The first element that is added is an **`integer (21)`**, the second element is a **`float (50.0889)`**, the third element is a **`double (2.0)`**, and the fourth element is a **`string ('Stingo').`**
 
 After all of the elements have been added to the list, the code prints the list using the print() function. The output of the code will be a list containing the four elements that were added, in the order they were added: `[21, 50.0889, 2.0, 'Stingo']`.
 
