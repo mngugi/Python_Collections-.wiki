@@ -1,10 +1,18 @@
+## appendlist.py
+This code defines an empty list called "empty", and then uses the `append()` method to add several different data types to the list. The `append()` method adds an element to the end of a list.
+
+The first element that is added is an ``integer (21`)`, the second element is a `float (50.0889)`, the third element is a `double (2.0)`, and the fourth element is a `string ('Stingo')`.
+
+After all of the elements have been added to the list, the code prints the list using the print() function. The output of the code will be a list containing the four elements that were added, in the order they were added: `[21, 50.0889, 2.0, 'Stingo']`.
+
+
 ## SimpleFraction.py
 
 This code imports the Fraction class from the fractions module and creates a new Fraction object with a numerator of 5 and a denominator of 10. The Fraction class is a built-in Python class that represents fractions.
 
 When you run this code, it will print the fraction as a string, like this:
 
-`Printed answer is : `1/2``
+`Printed answer is : 1/2`
 The Fraction class has a number of useful methods that you can use to perform operations on fractions, such as addition, subtraction, multiplication, and division. 
 
 For example, you can add two fractions like this:
