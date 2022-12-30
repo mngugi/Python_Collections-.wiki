@@ -746,6 +746,26 @@ The second part of the code is a set called names, which contains six strings. A
 The third part of the code is a dictionary called names, which contains six key-value pairs. A dictionary is a collection data type in Python that is unordered, changeable, and indexed. It is written using curly brackets, and it consists of keys and values. The code then uses a for loop to iterate through the dictionary and print out each key-value pair.Overall, this code is a simple program that demonstrates the use of lists, sets, and dictionaries in Python, and how to access and print their elements.
 
 ---
+## tryExcept.py
+**Code:**
+```python
+# -*- coding: utf-8 -*-
+"""
+Spyder Editor
+This is a temporary script file.
+Author: Mwangi 
+a try ... except error handler 
+"""
+try:
+    x = int(input("Enter an integer number: "))
+    
+except ValueError:
+    print("Invalid Number! Try again ")
 
+```
+The code you have provided is a basic implementation of a `try-except` block in Python. The try block contains the code that might throw an exception, and the except block contains the code that will handle the exception if it is raised.
 
+In this case, the try block is attempting to cast the user's input to an integer using the `int()` function. If the input cannot be cast to an integer (for example, if the user enters a string or a float), a `ValueError` will be raised. The except block will catch this error and print a message to the user, telling them to try again.
+
+This is a useful way to handle errors and ensure that your code continues to run smoothly even if something goes wrong. You can use try-except blocks to handle a wide variety of errors, including syntax errors, type errors, and other exceptions that might occur while your code is running.
 
