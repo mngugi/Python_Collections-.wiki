@@ -23,9 +23,9 @@ A function is a block of code that performs a specific task and can be called by
 In this code, the function `Hello()` simply returns the string `"Hello World Coders"`. To call the function, you can use its name followed by parentheses `()`. When the function is called, the code inside the function will be executed and the returned value will be printed.
 
 Functions can also take arguments, which are values that can be passed to the function when it is called. The arguments are placed inside the parentheses in the function definition, and can be used inside the function as variables.
-
 Functions can also return a value using the return keyword. The returned value can be stored in a variable or used in an expression.
 Overall, functions are a useful tool for organizing and reusing code in your programs.
+
 --------
 ## in.py
 **Code:**
@@ -55,8 +55,9 @@ The in keyword is used to check if a value is contained in a container, such as 
 
 The for loop in the second example iterates over the characters in the string `"Pandas"` and prints each character.
 
-The is keyword is used to test object identity. It returns `True` if the two objects being compared are the same object, and `False` if they are not. In the third example, the is keyword is used to compare the string `"''is''"` with the empty string. Because these are two different objects, the condition is False.
-Overall, the in and is keywords are useful tools for testing values and object identity in your programs.
+The is keyword is used to test object identity. It returns `True` if the two objects being compared are the same object, and `False` if they are not. In the third example, the is keyword is used to compare the string `"''is''"` with the empty string. Because these are two different objects, the condition is False.Overall, the in and is keywords are useful tools for testing values and object identity in your programs.
+
+---
 ==========================
 ## 1. mainfunction.py
 **Code:**
