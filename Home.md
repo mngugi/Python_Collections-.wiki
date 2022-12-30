@@ -28,7 +28,7 @@ Functions can also return a value using the return keyword. The returned value c
 
 Overall, functions are a useful tool for organizing and reusing code in your programs.
 ==========================
-##1. mainfunction.py
+## 1. mainfunction.py
 **Code:**
 ```python
 # -*- coding: utf-8 -*-
@@ -57,11 +57,11 @@ The `main()` function is a special function in Python that is often used as the 
 
 In this code, the `main()` function simply prints the string "`yes it is main method function`". The if statement at the bottom of the code checks if the current file is being run as the main program, using the built-in variable `__name__`. If `__name__` is equal to '`__main__'`, it means that the current file is being run as the main program, and the main() function is called.
 
-This structure is often used in Python programs to allow the code in the file to be imported and used in other programs, without executing the `main()` function. If the file is imported as a module, the `__name__` variable will be set to the name of the module, and the main() function will not be called.
+This structure is often used in Python programs to allow the code in the file to be imported and used in other programs, without executing the `main()` function. If the file is imported as a module, the `__name__` variable will be set to the name of the module, and the `main()` function will not be called.
 
 Overall, the `main()` function is a useful way to organize and structure your code, and to specify the entry point for a program.
 
-**2. importmainfunction.py**
+## 2. importmainfunction.py
 **Code:**
 ```python
 # -*- coding: utf-8 -*-
