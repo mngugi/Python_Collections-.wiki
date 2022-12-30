@@ -55,11 +55,6 @@ When the functions are called and the values of the global variables are printed
 It's important to note that using the global keyword is generally not recommended, as it can make your code more difficult to understand and maintain. Instead, it is generally better to pass the global variables as arguments to the function, and return the modified values if necessary.
 
 
-
-Regenerate response
-
-
-
 ## functions.py
 **Code:** 
 
