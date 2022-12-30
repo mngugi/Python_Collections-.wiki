@@ -146,7 +146,7 @@ Importing a module allows you to reuse code and organize your program into multi
 
 Overall, importing modules is a useful way to structure and organize your code, and to reuse code across multiple programs.
 
-===========================
+---
 
 ## global_nonlocal.py
 **Code:**
@@ -203,7 +203,7 @@ The function `mod1()` uses the global keyword to define the global variable `i` 
 When the functions are called and the values of the global variables are printed, you can see that the values have been modified by the functions.
 
 It's important to note that using the global keyword is generally not recommended, as it can make your code more difficult to understand and maintain. Instead, it is generally better to pass the global variables as arguments to the function, and return the modified values if necessary.
-
+---
 
 ## functions.py
 **Code:** 
@@ -244,7 +244,7 @@ Functions can also return a value using the return keyword. The returned value c
 
 Overall, functions are a useful tool for organizing and reusing code in your programs.
 
------
+---
 
 
 **Code:**
@@ -319,6 +319,7 @@ The `if-elif-else` ladder allows you to specify multiple conditions and execute 
 
 It's also worth noting that you can use any expression as a condition in an if statement, as long as it evaluates to a boolean value `(True or False)`. In the fourth example, the condition '`is a string data type `' is a string literal, which is always True when used as a condition. This means that the code block `print('d is string')` will always be executed.
 
+---
 ## appendlist.py
 **Code:**
 ```python
@@ -350,7 +351,7 @@ This code defines an empty list called "empty", and then uses the `append()` met
 The first element that is added is an **`integer (21)`**, the second element is a **`float (50.0889)`**, the third element is a **`double (2.0)`**, and the fourth element is a **`string ('Stingo').`**
 
 After all of the elements have been added to the list, the code prints the list using the print() function. The output of the code will be a list containing the four elements that were added, in the order they were added: `[21, 50.0889, 2.0, 'Stingo']`.
-
+---
 
 ## SimpleFraction.py
 **Code:**
@@ -392,7 +393,7 @@ You can also use the Fraction class to convert a decimal number to a fraction. F
 `print(f)  # prints 1/4`
 
 ```
-
+---
 ## Classes in Python
 
 Purpose : this is  classes and objects in python 
@@ -455,6 +456,7 @@ This will call the `Gkeeper()` method on the soccer object and execute the code 
 
 The self keyword is used to refer to the current object within the class methods. It is equivalent to this in Java. When you call a method on an object, the object is automatically passed as the first argument to the method, so you don't need to specify it explicitly.
 
+---
 
 ##  **ClassesandObjects.py**
 **Code:**
