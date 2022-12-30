@@ -549,3 +549,54 @@ To run this script, you can use the python command followed by the name of the s
 
 python football.py
 This will create an object of the Football class, call its methods, and print the messages that are produced by those methods.
+---
+**Code**
+```python
+# -*- coding: utf-8 -*-
+"""
+Created on Sat Jun 22 14:47:20 2019
+Author:Mwangi
+Purpose: Lists ,Sets and Dictionaries in Python
+- A list is a container which we used to store multiple data
+- Set is also another python collection data type. Set’s can’t have duplicates.
+- Dictionary is also a python collection data type. These are unordered, changeable 
+- and indexed. In python dictionaries are written using curly brackets. “{}”. Dictionaries have keys and values.
+"""
+print("---------Lists----------\n")
+
+Lists_Participants = [10,21,23,36,25,14,78,96,85,74,41,52,63,30,20,]
+print (Lists_Participants)
+print(Lists_Participants[2])
+print(Lists_Participants[7])
+print(Lists_Participants[5])
+print(Lists_Participants[9])
+
+print("---------Sets----------\n")
+
+names = {'Ben','Penalty', 'Curtis', 'Yidah','Curtis', 'Everton', 'Yidah'}
+for i in names:
+    print(i)
+    
+
+print("---------Dictionaries----------\n")
+
+names = {'Ben - ':'Male ','Penalty - ':'Sports', 'Curtis - ':'Male', 'Yidah - ':'Player','Curtis - ':'Boy','Everton - ':'Club', 'Yidah - ':'Man'}
+for i, j  in names.items():
+    print(i+j)
+```
+This code is a program that demonstrates the use of lists, sets, and dictionaries in Python.
+
+The first part of the code is a list called `Lists_Participants`, which contains 15 integers. The list is then printed to the screen using the `print()` function.
+
+The next four lines of code print out the third, eighth, sixth, and tenth elements of the list, respectively. This is done by using the list indexing syntax, which allows you to access specific elements of the list by their position in the list.
+
+The second part of the code is a set called names, which contains six strings. A set is a collection data type in Python that is unordered and does not allow duplicates. The code then uses a for loop to iterate through the set and print out each element.
+
+The third part of the code is a dictionary called names, which contains six key-value pairs. A dictionary is a collection data type in Python that is unordered, changeable, and indexed. It is written using curly brackets, and it consists of keys and values. The code then uses a for loop to iterate through the dictionary and print out each key-value pair.
+
+Overall, this code is a simple program that demonstrates the use of lists, sets, and dictionaries in Python, and how to access and print their elements.
+
+---
+
+
+
