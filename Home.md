@@ -48,7 +48,7 @@ The global keyword is used to define a variable inside a function as a global va
 
 In this code, the variables `i` and `j` are defined outside of any function and are therefore global variables. The function `read()` simply prints the values of these global variables.
 
-The function ``mod1()` uses the global keyword to define the global variable `i` as a global variable inside the function. It then modifies the value of ``i to be 410`. The function `mod_1a()` does the same thing with the global variable `j`.
+The function `mod1()` uses the global keyword to define the global variable `i` as a global variable inside the function. It then modifies the value of `i to be 410`. The function `mod_1a()` does the same thing with the global variable `j`.
 
 When the functions are called and the values of the global variables are printed, you can see that the values have been modified by the functions.
 
