@@ -357,6 +357,50 @@ The `if-elif-else` ladder allows you to specify multiple conditions and execute 
 It's also worth noting that you can use any expression as a condition in an if statement, as long as it evaluates to a boolean value `(True or False)`. In the fourth example, the condition '`is a string data type `' is a string literal, which is always True when used as a condition. This means that the code block `print('d is string')` will always be executed.
 
 ---
+## loops.py
+**Code:**
+
+```python
+# -*- coding: utf-8 -*-
+"""
+Created on Tue Jul  9 21:40:39 2019
+Author : Mwangi
+Purpose : For and while loops
+     
+"""
+print("-------- for loop --------\n")
+
+clubs = ["Manchester united", "Chelsea", "Juventus", "Milan"]
+for c in clubs:
+    print(c)
+    
+print("-------- while loop --------\n")
+
+i = 0
+while i < 10:
+    print(i)
+    i +=1 
+    
+print("--------while and break loop --------\n")    
+    
+j = 0
+while j < 10 :
+    j += 1
+    if j == 5:
+        
+        print("-------- break here then continue --------\n")
+        continue
+    print(j)
+
+```
+This code defines a list of strings called clubs and iterates over it using a `for` loop. It prints each element in the list to the console.
+
+The code also defines a variable `i` and uses a while loop to iterate as long as `i` is less than 10. Inside the loop, it prints the value of `i` and increments `i by 1` on each iteration.
+
+Finally, the code defines a variable `j` and uses a while loop to iterate as long as `j` is less than 10. Inside the loop, it increments `j` by 1 and then checks if `j` is equal to `5`. If it is, it prints a message and uses the continue statement to skip the rest of the loop and move on to the next iteration. Otherwise, it prints the value of `j`.
+
+The for loop and the while loop are two common types of loops in Python that are used to repeat a block of code a certain number of times. The for loop is used to iterate over a sequence (such as a list or tuple) or other iterable object, while the while loop is used to repeat a block of code as long as a certain condition is met. The break and continue statements can be used to control the flow of the loop, allowing you to exit the loop early or skip certain iterations.
+
 ## appendlist.py
 **Code:**
 ```python
