@@ -27,6 +27,27 @@ Functions can also return a value using the return keyword. The returned value c
 Overall, functions are a useful tool for organizing and reusing code in your programs.
 
 ---
+## pythonkeywords.py
+**Code:**
+```python
+# -*- coding: utf-8 -*-
+"""
+Spyder Editor
+Author : Mwangi
+Purpose : a program to print pythons keywords 
+"""
+import keyword 
+print('Python Keywords are:')
+print (keyword.kwlist)
+```
+This code imports the keyword module and uses it to print a list of Python keywords.
+
+The keyword module is a built-in module in Python that provides functions for testing whether a string is a keyword in Python. The `kwlist` attribute of the keyword module is a list of all the keywords in Python.
+
+In this code, the import statement is used to import the keyword module, and the print function is used to print a message and the list of keywords stored in the `kwlist` attribute.
+
+The output of this code will be a list of all the keywords in Python, such as `and, as, assert, break, class, continue, def, del, elif, else, except, False, finally, for, from, global, if, import, in, is, lambda, None, nonlocal, not, or, pass, raise, return, True, try, while, and with.` These keywords are reserved words in Python and cannot be used as variable names or function names.
+
 ## mathOperators.py
 **Code:**
 ```python 
