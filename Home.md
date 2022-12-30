@@ -1,3 +1,65 @@
+## global_nonlocal.py
+**Code:**
+```python
+# -*- coding: utf-8 -*-
+"""
+Spyder Editor
+Author : Mwangi
+Purpose : Global and non-local:
+    
+    - global : This keyword is used to define a variable inside the function to be of a global scope.
+    
+"""
+
+# initialize a global variable i
+
+i = 140
+j = 'stringos'
+
+#read
+def read():
+     print (i)
+     print (j)
+     print ('----')
+     
+# change the value of i to 410
+def mod1() :
+    global i
+    i = 410
+    print ('----')
+def mod_1a() :
+    global j 
+    j = 'strings' 
+    print ('----')
+# read the values and printing the results     
+read()
+mod1()
+read()
+mod_1a()
+read()
+
+```
+
+This code demonstrates how to use the `global` keyword to access global variables from within a function.
+
+In Python, variables defined outside of a function are considered global variables, and can be accessed from anywhere in the program. However, variables defined inside a function are considered local variables, and are only accessible within the function.
+
+The global keyword is used to define a variable inside a function as a global variable, rather than a local variable. This allows you to access and modify the value of the global variable from within the function.
+
+In this code, the variables `i` and `j` are defined outside of any function and are therefore global variables. The function `read()` simply prints the values of these global variables.
+
+The function ``mod1()` uses the global keyword to define the global variable `i` as a global variable inside the function. It then modifies the value of ``i to be 410`. The function `mod_1a()` does the same thing with the global variable `j`.
+
+When the functions are called and the values of the global variables are printed, you can see that the values have been modified by the functions.
+
+It's important to note that using the global keyword is generally not recommended, as it can make your code more difficult to understand and maintain. Instead, it is generally better to pass the global variables as arguments to the function, and return the modified values if necessary.
+
+
+
+Regenerate response
+
+
+
 ## functions.py
 **Code:** 
 
