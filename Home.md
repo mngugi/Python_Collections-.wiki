@@ -134,8 +134,59 @@ Finally, the code performs some more complex mathematical operations that involv
 In Python, the order of operations follows the standard order of operations (PEDMAS or BODMAS). This means that exponentiation is performed before multiplication and division, which are performed before addition and subtraction. Parentheses can be used to specify the order of operations if needed.
 
 ---
+## tutology.py 
+**Code:**
+```python
+# -*- coding: utf-8 -*-
+"""
+Spyder Editor
+Author : Mwangi
+Purpose : a simple program to compute a simple truth and false 
+"""
+
+# print the OR logical operation 
+print('-------or----------')
+print (True or True)
+print('-----------------')
+print (True or False)
+print('-----------------')
+print (False or True)
+print('-----------------')
+print (False or False)
+print('-----------------')
+# print the ANd logical operation 
+print('-------And----------')
+print (True and True)
+print('-----------------')
+print (True and False)
+print('-----------------')
+print (False and True)
+print('-----------------')
+print (False and False)
+print('-----------------')
+
+```
+This code is using the logical operators or and and to perform boolean operations. The `or `operator returns `True` if either of the operands is `True`, and `False` if both operands are `False`. The and operator returns `True` only if both operands are `True`, and `False` if either operand is `False`.
+
+The code first prints the result of the or operator applied to various combinations of `True` and `False` operands. Then, it prints the result of the and operator applied to the same combinations of operands.
+
+The output of this code will be:
+```
+-------or----------
+True
+True
+True
+False
+-------And----------
+True
+False
+False
+False
+```
+
 
 ## in.py
+
 **Code:**
 ```python
 # -*- coding: utf-8 -*-
