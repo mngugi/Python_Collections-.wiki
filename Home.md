@@ -27,6 +27,69 @@ Functions can also take arguments, which are values that can be passed to the fu
 Functions can also return a value using the return keyword. The returned value can be stored in a variable or used in an expression.
 
 Overall, functions are a useful tool for organizing and reusing code in your programs.
+==========================
+##1. mainfunction.py
+**Code:**
+```python
+# -*- coding: utf-8 -*-
+"""
+Spyder Editor
+Author : Mwangi
+Purpose : a simple main example 
+"""
+print ('is this a main function example ?') #this code will be executed first 
+
+def main():
+    print('yes it is main method function') # then this will be excuted second 
+    
+# for the code to excute the main method then a condition is given i.e.,
+    
+if __name__ == '__main__':
+    main()
+    
+# the mainfunction can be imported in another program file i.e
+# import mainfunction
+# note this will call print ('is this a main function example ?')
+```
+This code demonstrates how to use the `main()` function in Python.
+
+The `main()` function is a special function in Python that is often used as the entry point for a program. It is usually defined at the bottom of a program file, and is called when the program is run.
+
+In this code, the `main()` function simply prints the string "`yes it is main method function`". The if statement at the bottom of the code checks if the current file is being run as the main program, using the built-in variable `__name__`. If `__name__` is equal to '`__main__'`, it means that the current file is being run as the main program, and the main() function is called.
+
+This structure is often used in Python programs to allow the code in the file to be imported and used in other programs, without executing the `main()` function. If the file is imported as a module, the `__name__` variable will be set to the name of the module, and the main() function will not be called.
+
+Overall, the `main()` function is a useful way to organize and structure your code, and to specify the entry point for a program.
+
+**2. importmainfunction.py**
+**Code:**
+```python
+# -*- coding: utf-8 -*-
+"""
+Spyder Editor
+Author : Mwangi
+Purpose : this program imports mainfunction 
+"""
+# note this will call print ('is this a main function example ?') first and 
+# print ("call mainfunction ") second
+import mainfunction
+print ("call mainfunction ")
+```
+
+This code demonstrates how to import a module in Python.
+
+In Python, a module is a file that contains a collection of related functions and variables. You can use the import statement to import a module and use its functions and variables in your program.
+
+In this code, the module `mainfunction` is imported using the `import` statement. When the module is imported, the code in the module is executed. In this case, the code in the module mainfunction includes a print statement that prints the string `"is this a main function example ?"`
+
+After the module is imported, the code in the current file continues to execute, and the string `"call mainfunction"` is printed.
+
+Importing a module allows you to reuse code and organize your program into multiple files. It is a common practice to put related functions and variables in a module, and then import the module into your program when needed.
+
+Overall, importing modules is a useful way to structure and organize your code, and to reuse code across multiple programs.
+
+===========================
+
 ## global_nonlocal.py
 **Code:**
 ```python
