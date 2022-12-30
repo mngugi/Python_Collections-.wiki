@@ -85,7 +85,49 @@ Here is a breakdown of what each line does:
 `w = float(x) + 2.5` - This line converts the value of `x` to a float using the `float()` function, adds` 2.5 `to it, and assigns the result to the variable `w`.
 
 ---
+## inputs.py
+**Code:**
+```python
+# -*- coding: utf-8 -*-
+"""
+Spyder Editor
+Author:Mwangi
+Purpose: A program for variable input
+    
+"""
+#input variables
+first_name = input("First Name: ")
+Middle_name = input("Middle Name: ")
+Last_name = input("First Name: ")
+age = input("Age : ")
+gender = input("Gender: ")
+title = input("Title: ")
 
+# print output
+print(title)
+print(first_name)
+print(Middle_name)
+print(Last_name)
+print(age, "years")
+print(gender)
+
+```
+This code is a simple program that asks the user to input their first name, middle name, last name, age, gender, and title. It then prints out these variables in the specified order.
+
+The first line of the code, `# -*- coding: utf-8 -*-`, is called a "shebang" and is used to specify the encoding of the script. It is not necessary for the code to run, but it is a good practice to include it at the top of your Python scripts, especially if they contain non-ASCII characters.
+
+The next line, `"""`, marks the beginning and end of a multi-line string, which is used as a documentation string (also known as a docstring) for the script. Docstrings provide a brief description of the purpose of the script and are usually placed at the top of the script, immediately after the shebang.
+
+The next three lines are input statements that prompt the user to enter their first name, middle name, and last name, respectively. The inputs are stored in the variables `first_name, Middle_name,` and `Last_name.`
+
+The next line is an input statement that prompts the user to enter their age, which is stored in the age variable. The line after that is an input statement that prompts the user to enter their gender, which is stored in the gender variable. The final input statement prompts the user to enter their title, which is stored in the title variable.
+
+The final six lines of the code are print statements that print out the variables in the specified order. The `print()` function takes the variables as arguments and prints them to the screen.
+
+Overall, this code is a simple program that prompts the user to input their personal information, and then prints out this information in a formatted way.
+
+
+---
 ## 1. mainfunction.py
 **Code:**
 ```python
