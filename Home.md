@@ -1,3 +1,74 @@
+## decisions.py
+**Code:** 
+
+```python
+# -*- coding: utf-8 -*-
+"""
+Spyder Editor
+Author : Mwangi
+Purpose : decision making python program
+"""
+# if condition
+
+a = 5 ;
+if (a > 7):
+    print ("5 is less than 7")
+print ("STOP1!")
+
+# if else condition
+
+b = 10 ;
+if (b < 11 ) :
+    print ("10 is less than 11")
+    
+else:    
+    print ("STOP2!")
+# nested if 
+
+
+i = 10
+if (i == 10): 
+    #  First if statement 
+    if (i < 15): 
+        print ("i is smaller than 15") 
+    # Nested - if statement 
+    # Will only be executed if statement above 
+    # it is true 
+    if (i < 12): 
+        print ("i is smaller than 12 too") 
+    else: 
+        print ("i is greater than 15") 
+
+
+#if-elif-else ladder        
+#c = 2
+c = 20        
+d = 'done'
+
+if (c == 20):
+    print ("c is twenty")
+elif (c == 25):
+    print("c is twentyfive")
+elif ('is a string data type '):
+    print ('d is string')
+else:
+    
+    print ('STOP3 and EXIT!!!!')
+
+```
+
+This code demonstrates different types of decision making statements in Python.
+
+The `if` statement allows you to execute a block of code if a certain condition is met. In the first example, the condition is `a > 7`. If this condition is `True`, the code block `print("5 is less than 7")` will be executed. `If` the condition is `False`, the code block will be skipped.
+
+The `if-else` statement allows you to specify two code blocks: one to be executed if the condition is `True`, and another to be executed if the condition is `False`. In the second example, the condition is `b < 11`. If this condition is `True`, the code block `print("10 is less than 11")` will be executed. If the condition is `False`, the code block `print("STOP2!")` will be executed instead.
+
+The nested if statement allows you to use an if statement inside another `if` statement. In the third example, the inner if statement's condition is `i < 12`. This inner `if` statement will only be executed if the outer `if` statement's condition, `i == 10`, is `True`. If the outer `if` statement's condition is `False`, the inner `if` statement will be skipped.
+
+The `if-elif-else` ladder allows you to specify multiple conditions and execute different code blocks based on which condition is met. In the fourth example, the program checks the value of` c` and executes the corresponding code block based on the value. If `c is 20`, the code block `print("c is twenty")` will be executed. If `c is 25`, the code block `print("c is twentyfive")` will be executed. If `c` is neither `20` nor `25`, the code block `print("STOP3 and EXIT!!!!")` will be executed.
+
+It's also worth noting that you can use any expression as a condition in an if statement, as long as it evaluates to a boolean value `(True or False)`. In the fourth example, the condition '`is a string data type `' is a string literal, which is always True when used as a condition. This means that the code block `print('d is string')` will always be executed.
+
 ## appendlist.py
 **Code:**
 ```python
