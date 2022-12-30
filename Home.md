@@ -1,5 +1,48 @@
-## decisions.py
+## functions.py
 **Code:** 
+
+
+```python
+"""
+Author : Mwangi
+Purpose : two  basic python  functions
+for computing a sentence and calculating profit 
+"""
+print(" ----- Example 1 ---- \n")
+def  simple():
+      p = print(" this is a function simple()")
+# call the function 
+simple()   
+
+print(" ----- Example 2 ---- \n")
+
+def profit( ):
+      buying_price  = 12000
+      selling_price  = 15000
+      Net_Profit = selling_price - buying_price
+      print ("Net profit is : ", Net_Profit)
+profit()
+```
+This code demonstrates how to define and call functions in Python.
+
+A function is a block of code that performs a specific task and can be called by name. In Python, you can define a function using the def keyword, followed by the function name and a set of parentheses `().` The code block inside the function is indented.
+
+In the first example, the function `simple()` simply prints a sentence. To call the function, you can simply use its name followed by parentheses `()`. When the function is called, the code inside the function will be executed.
+
+In the second example, the function `profit()` calculates the profit from selling a product given the buying price and the selling price. The function first defines the variables `buying_price` and `selling_price`, and then calculates the profit by subtracting the buying price from the selling price. Finally, it prints the profit. To call the function, you can use its name followed by `parentheses ()`.
+
+Functions can also take arguments, which are values that can be passed to the function when it is called. The arguments are placed inside the parentheses in the function definition, and can be used inside the function as variables.
+
+Functions can also return a value using the return keyword. The returned value can be stored in a variable or used in an expression.
+
+Overall, functions are a useful tool for organizing and reusing code in your programs.
+
+-----
+
+
+**Code:**
+## decisions.py
+
 
 ```python
 # -*- coding: utf-8 -*-
