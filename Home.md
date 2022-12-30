@@ -26,7 +26,37 @@ Functions can also take arguments, which are values that can be passed to the fu
 
 Functions can also return a value using the return keyword. The returned value can be stored in a variable or used in an expression.
 Overall, functions are a useful tool for organizing and reusing code in your programs.
+--------
+## in.py
+**Code:**
+```python
+# -*- coding: utf-8 -*-
+"""
+Spyder Editor
+Author : Mwangi
+Purpose : the 'in ' and 'is' are keywords in python :
+    - in checks if a container contains a vlaue
+    - is used to test object identity
+"""
+if 'a' in 'Pandas':
+    print ("there are 2 a letters in the word pandas")
+else :print (" Panda is a python data science package")
 
+for i in 'Pandas':
+    print (i, end="")
+    
+    print ('\r')
+    
+    print ("is",''is'') # if a letter value is found and correct print is True
+```
+This code demonstrates how to use the in and is keywords in Python.
+
+The in keyword is used to check if a value is contained in a container, such as a list, tuple, or string. In the first example, the `in` keyword is used to check if the string `"a"` is contained in the string `"Pandas"`. If the value is found, the condition is `True`, and the code block `print("there are 2 a letters in the word pandas")` is executed. If the value is not found, the condition is `False` and the code block `print(" Panda is a python data science package")` is executed instead.
+
+The for loop in the second example iterates over the characters in the string `"Pandas"` and prints each character.
+
+The is keyword is used to test object identity. It returns `True` if the two objects being compared are the same object, and `False` if they are not. In the third example, the is keyword is used to compare the string `"''is''"` with the empty string. Because these are two different objects, the condition is False.
+Overall, the in and is keywords are useful tools for testing values and object identity in your programs.
 ==========================
 ## 1. mainfunction.py
 **Code:**
