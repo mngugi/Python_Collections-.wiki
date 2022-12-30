@@ -57,7 +57,34 @@ The for loop in the second example iterates over the characters in the string `"
 
 The is keyword is used to test object identity. It returns `True` if the two objects being compared are the same object, and `False` if they are not. In the third example, the is keyword is used to compare the string `"''is''"` with the empty string. Because these are two different objects, the condition is False.Overall, the in and is keywords are useful tools for testing values and object identity in your programs.
 
-**---**
+---
+
+**Code:**
+```python
+# -*- coding: utf-8 -*-
+"""
+Spyder Editor
+This is a temporary script file.
+Author: Mwangi 
+a simple user input function example 
+"""
+
+x = input()
+y = 'x is ineger'
+z = int(x) +1
+w = float(x) + 2.5
+```
+
+The code you have provided is a simple script that takes user input and assigns it to the variable `x`. The variable `x` is then converted to an integer and assigned to the variable `z`, and is also converted to a float and assigned to the variable `w`. The variable `y` is assigned the string value '`x is ineger`' (note the typo in the string).
+
+Here is a breakdown of what each line does:
+
+`x = input()` - This line prompts the user to enter some input, which is then stored as a string in the variable x.
+`y = 'x is ineger'` - This line assigns the string value `'x is ineger'` to the `variable y`.
+`z = int(x) + 1` - This line converts the value of `x` to an integer using the `int()` function, adds `1` to it, and assigns the result to the variable z.
+`w = float(x) + 2.5` - This line converts the value of `x` to a float using the `float()` function, adds` 2.5 `to it, and assigns the result to the variable `w`.
+
+---
 
 ## 1. mainfunction.py
 **Code:**
