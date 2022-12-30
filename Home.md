@@ -1,3 +1,32 @@
+## hello.py
+**Code:**
+```python
+# -*- coding: utf-8 -*-
+"""
+Spyder Editor
+Author : Mwangi
+Purpose : Simple hello world function
+programming starts at function modules
+"""
+def Hello():
+    p = ("Hello World Coders")
+    return p
+    
+# call the function hello()    
+print("Call the phrase in the function:", Hello())
+```
+
+This code demonstrates how to define and call a function in Python.
+
+A function is a block of code that performs a specific task and can be called by name. In Python, you can define a function using the def keyword, followed by the function name and a set of parentheses `()`. The code block inside the function is indented.
+
+In this code, the function `Hello()` simply returns the string `"Hello World Coders"`. To call the function, you can use its name followed by parentheses `()`. When the function is called, the code inside the function will be executed and the returned value will be printed.
+
+Functions can also take arguments, which are values that can be passed to the function when it is called. The arguments are placed inside the parentheses in the function definition, and can be used inside the function as variables.
+
+Functions can also return a value using the return keyword. The returned value can be stored in a variable or used in an expression.
+
+Overall, functions are a useful tool for organizing and reusing code in your programs.
 ## global_nonlocal.py
 **Code:**
 ```python
