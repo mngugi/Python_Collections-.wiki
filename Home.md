@@ -115,9 +115,7 @@ The `main()` function is a special function in Python that is often used as the 
 
 In this code, the `main()` function simply prints the string "`yes it is main method function`". The if statement at the bottom of the code checks if the current file is being run as the main program, using the built-in variable `__name__`. If `__name__` is equal to '`__main__'`, it means that the current file is being run as the main program, and the main() function is called.
 
-This structure is often used in Python programs to allow the code in the file to be imported and used in other programs, without executing the `main()` function. If the file is imported as a module, the `__name__` variable will be set to the name of the module, and the `main()` function will not be called.
-
-Overall, the `main()` function is a useful way to organize and structure your code, and to specify the entry point for a program.
+This structure is often used in Python programs to allow the code in the file to be imported and used in other programs, without executing the `main()` function. If the file is imported as a module, the `__name__` variable will be set to the name of the module, and the `main()` function will not be called.Overall, the `main()` function is a useful way to organize and structure your code, and to specify the entry point for a program.
 
 ## 2. importmainfunction.py
 **Code:**
@@ -142,9 +140,7 @@ In this code, the module `mainfunction` is imported using the `import` statement
 
 After the module is imported, the code in the current file continues to execute, and the string `"call mainfunction"` is printed.
 
-Importing a module allows you to reuse code and organize your program into multiple files. It is a common practice to put related functions and variables in a module, and then import the module into your program when needed.
-
-Overall, importing modules is a useful way to structure and organize your code, and to reuse code across multiple programs.
+Importing a module allows you to reuse code and organize your program into multiple files. It is a common practice to put related functions and variables in a module, and then import the module into your program when needed.Overall, importing modules is a useful way to structure and organize your code, and to reuse code across multiple programs.
 
 ---
 
@@ -200,9 +196,8 @@ In this code, the variables `i` and `j` are defined outside of any function and 
 
 The function `mod1()` uses the global keyword to define the global variable `i` as a global variable inside the function. It then modifies the value of `i to be 410`. The function `mod_1a()` does the same thing with the global variable `j`.
 
-When the functions are called and the values of the global variables are printed, you can see that the values have been modified by the functions.
+When the functions are called and the values of the global variables are printed, you can see that the values have been modified by the functions.It's important to note that using the global keyword is generally not recommended, as it can make your code more difficult to understand and maintain. Instead, it is generally better to pass the global variables as arguments to the function, and return the modified values if necessary.
 
-It's important to note that using the global keyword is generally not recommended, as it can make your code more difficult to understand and maintain. Instead, it is generally better to pass the global variables as arguments to the function, and return the modified values if necessary.
 ---
 
 ## functions.py
