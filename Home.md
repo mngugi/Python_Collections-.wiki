@@ -934,11 +934,40 @@ r.mainloop()
 This code creates a button widget using the Tkinter library in Python. The Tk() function creates a Tkinter window. The echoPhraseInMsgBox() function is used to display a message in a message box when the button is pressed using the messagebox.showinfo() function. The button widget is created using the Button() function and is added to the window using the .pack() function. The .mainloop() function is used to keep the window open until the user closes it.
 
 **Output**
+
 ![Screenshot from 2023-01-16 15-30-14](https://user-images.githubusercontent.com/6685756/212678657-10fafed3-0dd4-44fa-aebb-1d3d6cf75ba3.png)
 
 ---
 
+### 
+**Code:**
+```python
+# In this code a function echoPhrase() is created and
+# it is called by the press of a button in other words 
+# a button can be used for argument parsing.
+# This code also demonstrates customization of functions in python.
 
+
+from tkinter import *
+import tkinter as tk
+
+r = tk.Tk()
+def echoPhrase():
+    print("Echoed message is, Button Pressed")
+
+r.title('Buttons')
+button = tk.Button(r, text='Print', width=25, command=echoPhrase)
+
+button.pack()
+
+```
+This code creates a button widget using the Tkinter library in Python. The Tk() function creates a Tkinter window and the .title() function sets the title of the window. The echoPhrase() function is used to print a message when the button is pressed. The button widget is created using the Button() function and is added to the window using the .pack() function. Finally, the .mainloop() function is used to keep the window open until the user closes it.
+
+**Output**
+
+![Screenshot from 2023-01-16 15-35-56](https://user-images.githubusercontent.com/6685756/212679975-0b9ecdea-87f5-4aff-bef1-6a3e69e4c786.png)
+
+---
 
 
 
