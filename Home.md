@@ -877,5 +877,68 @@ This code creates a text box widget using the Tkinter library in Python. The Tk(
 
 ---
 
+### File_Delete.py
+**Code:**
+
+```python
+# this code deletes files from the directory folder
+
+import os
+from tkinter import *
+
+# Create an instance of tkinter window
+win = Tk()
+win.geometry("700x250")
+
+def Delete_File():
+    if os.path.exists("remove3.txt"):
+        os.remove("remove3.txt")
+    else:
+        print("The file does not exist") 
+    
+Delete_btn = Button(win, text="Delete", command=Delete_File)
+Delete_btn.pack()
+
+win.mainloop()
+
+```
+This code deletes a file called "remove3.txt" from a directory folder. The code uses the Tkinter library in Python to create an instance of a tkinter window. The .geometry() function is used to set the size of the window. The Delete_File() function is used to delete the file from the directory folder using the os.remove() function. The Delete_btn is a button widget used to call the Delete_File() function when clicked. The .pack() function is used to add the button widget to the window. Finally, the .mainloop() function is used to keep the window open until the user closes it.
+
+**Output**
+![Screenshot from 2023-01-16 14-37-14](https://user-images.githubusercontent.com/6685756/212669581-2cbf62bd-4119-483a-89b6-c23d0d48c72c.png)
+
+---
+
+### buttonMsgBox_GUI.py
+**Code:**
+```python
+# this code displays a message in a message box
+
+from tkinter import *
+import tkinter as tk
+from tkinter import messagebox
+
+r = tk.Tk()
+
+def echoPhraseInMsgBox():
+    return messagebox.showinfo("Button Pressed")
+   
+
+
+button = tk.Button(r, text='Print', width=25, command=echoPhraseInMsgBox)
+
+button.pack()
+r.mainloop()
+
+```
+This code creates a button widget using the Tkinter library in Python. The Tk() function creates a Tkinter window. The echoPhraseInMsgBox() function is used to display a message in a message box when the button is pressed using the messagebox.showinfo() function. The button widget is created using the Button() function and is added to the window using the .pack() function. The .mainloop() function is used to keep the window open until the user closes it.
+
+**Output**
+![Screenshot from 2023-01-16 15-30-14](https://user-images.githubusercontent.com/6685756/212678657-10fafed3-0dd4-44fa-aebb-1d3d6cf75ba3.png)
+
+---
+
+
+
 
 
