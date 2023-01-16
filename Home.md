@@ -939,7 +939,7 @@ This code creates a button widget using the Tkinter library in Python. The Tk() 
 
 ---
 
-### 
+### button_GUI.py
 **Code:**
 ```python
 # In this code a function echoPhrase() is created and
@@ -969,5 +969,86 @@ This code creates a button widget using the Tkinter library in Python. The Tk() 
 
 ---
 
+### fileOpen.py
+**Code:**
+
+```python
+# this code demonstrates opening of files in python 
+# the code only allows the user to open and read txt files.
+
+from tkinter import *
+from tkinter.ttk import *
+from tkinter.filedialog import askopenfile
+
+r = Tk()
+# this function will open a text file only after button is pressed
+def open_file():
+    f = askopenfile(mode ='r', filetypes =[('text file', '*.txt')]) #only txt files will be opened
+     if f is not None:
+        content = f.read()
+        print(content)
+#Below code is reuseable in the event of opening a file is required
+#with open("File_Open.txt", "r") as f:
+#    Label(r, text=f.read()).pack()
+
+bt= Button(r, text='Read', command= open_file)
+bt.pack(side = TOP, pady = 50)    
+    
+    
+
+r.mainloop()
+
+```
+
+This code creates a button widget using the Tkinter library in Python. The Tk() function creates a Tkinter window. The open_file() function is used to open a text file when the button is pressed using the askopenfile() function. The .read() function is used to read the contents of the file. The button widget is created using the Button() function and is added to the window using the .pack() function. Finally, the .mainloop() function is used to keep the window open until the user closes it.
+
+**Output**
+
+![Screenshot from 2023-01-16 15-46-17](https://user-images.githubusercontent.com/6685756/212681571-4f66fbe6-1c51-47f9-990e-a83d937539f4.png)
+
+---
+
+### test_mult_func.py
+**Code:**
+```python 
+# Import tkinter and Button Widget
+from tkinter import Tk
+from tkinter.ttk import Button
 
 
+# Demo function 1
+def fun1():
+	print("Function 1")
+
+
+# Demo function 2
+def fun2():
+	print("Function 2")
+
+
+if __name__ == "__main__":
+	# Creating top-level window
+	master = Tk()
+
+	# Setting window title
+	master.title("Bind multiple function to Button")
+
+	# Setting window Dimensions
+	master.geometry("400x250")
+
+	# Creating a button with more than one command using lambda
+	button = Button(master, text="Button", command=lambda: [fun1(), fun2()])
+
+	# Attaching button to the top-level window
+	# Always remember to attach your widgets to the top-level
+	button.pack()
+
+	# Mainloop that will run forever
+	master.mainloop()
+```
+This code creates a button widget using the Tkinter library in Python. The Tk() function creates a Tkinter window and the .title() function sets the title of the window. The .geometry() function is used to set the size of the window. The button widget is created using the Button() function and is added to the window using the .pack() function. The command argument of the Button() function is used to bind multiple functions to the button using the lambda keyword. Finally, the .mainloop() function is used to keep the window open until the user closes it.
+
+**Output**
+![Screenshot from 2023-01-16 15-51-09](https://user-images.githubusercontent.com/6685756/212682466-0c7c068e-4abb-46f1-8b3a-4552393f3c53.png)
+
+---
