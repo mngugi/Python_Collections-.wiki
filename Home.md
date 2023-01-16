@@ -820,3 +820,27 @@ In this case, the try block is attempting to cast the user's input to an integer
 
 This is a useful way to handle errors and ensure that your code continues to run smoothly even if something goes wrong. You can use try-except blocks to handle a wide variety of errors, including syntax errors, type errors, and other exceptions that might occur while your code is running.
 
+---
+
+## Graphical User Interface
+
+**Code:**
+```python
+# code creates a textbox
+import tkinter as tk
+from tkinter import *
+
+win = Tk()
+win.resizable(False, False)
+win.title("Text Box Widget")
+
+text = Text(win, height=10)
+text.pack()
+
+win.mainloop()
+
+```
+**Output**
+/home/sevenx/Pictures/Screenshots/Screenshot from 2023-01-16 13-49-07.png
+
+
