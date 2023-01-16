@@ -850,7 +850,8 @@ The code creates a GUI using the Tkinter library in Python. The first code creat
 ---
 
 ### Creat_textbox_withtext.py
-**Code: **
+**Code:**
+
 ```python
 # code creates a textbox
 import tkinter as tk
@@ -1049,6 +1050,8 @@ if __name__ == "__main__":
 This code creates a button widget using the Tkinter library in Python. The Tk() function creates a Tkinter window and the .title() function sets the title of the window. The .geometry() function is used to set the size of the window. The button widget is created using the Button() function and is added to the window using the .pack() function. The command argument of the Button() function is used to bind multiple functions to the button using the lambda keyword. Finally, the .mainloop() function is used to keep the window open until the user closes it.
 
 **Output**
+
+
 ![Screenshot from 2023-01-16 15-51-09](https://user-images.githubusercontent.com/6685756/212682466-0c7c068e-4abb-46f1-8b3a-4552393f3c53.png)
 
 ---
