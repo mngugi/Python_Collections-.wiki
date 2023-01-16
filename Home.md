@@ -840,7 +840,9 @@ text.pack()
 win.mainloop()
 
 ```
-**Output**
-/home/sevenx/Pictures/Screenshots/Screenshot from 2023-01-16 13-49-07.png
+**O
+![Screenshot from 2023-01-16 13-49-07](https://user-images.githubusercontent.com/6685756/212662009-dc2fce75-fc28-41ae-b2e9-79359327cd59.png)
+utput**
+
 
 
