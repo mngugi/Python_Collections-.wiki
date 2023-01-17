@@ -1083,7 +1083,7 @@ plt.plot(t,y2,'r--')
 **Output:**
 [Plotted  Graphs ](https://github.com/mngugi/Python_Programming-/blob/master/Matplot_Numpy.ipynb)
 
-## Pyplot.ipynb
+### Pyplot.ipynb
 **Code:**
 ```python
 import matplotlib.pyplot as plt
