@@ -1058,3 +1058,28 @@ This code creates a button widget using the Tkinter library in Python. The Tk() 
 ![Screenshot from 2023-01-16 15-51-09](https://user-images.githubusercontent.com/6685756/212682466-0c7c068e-4abb-46f1-8b3a-4552393f3c53.png)
 
 ---
+# Matplotlib
+### 
+```python
+import math
+import matplotlib.pyplot as plt
+import numpy as np
+print("Plot thickness of a line using linewidth")
+plt.plot([1,2,4,2,1,0,1,2,1,4],linewidth=2.0)
+plt.show()
+
+t = np.arange(0,5,0.1)
+y1 = np.sin(2*np.pi*t)
+y2 = np.sin(2*np.pi*t)
+plt.subplot(211)
+plt.plot(t,y1,'b-.')
+plt.subplot(212)
+plt.plot(t,y2,'r--')
+
+```
+
+**Output:**
+[Plotted  Graphs ](https://github.com/mngugi/Python_Programming-/blob/master/Matplot_Numpy.ipynb)
+
+
+
