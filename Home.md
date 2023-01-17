@@ -1059,7 +1059,9 @@ This code creates a button widget using the Tkinter library in Python. The Tk() 
 
 ---
 # Matplotlib
-### 
+### Matplot_Numpy.ipynb
+**Code:**
+
 ```python
 import math
 import matplotlib.pyplot as plt
@@ -1081,5 +1083,40 @@ plt.plot(t,y2,'r--')
 **Output:**
 [Plotted  Graphs ](https://github.com/mngugi/Python_Programming-/blob/master/Matplot_Numpy.ipynb)
 
+## Pyplot.ipynb
+**Code:**
+```python
+import matplotlib.pyplot as plt
+import numpy as np
+import math
+import pandas as pd
+a='''pass a list of numbers or an array to the plt.plot() function, matplotlib assumes it is the
+sequence of y values of the chart, and it associates them to the natural sequence of values x: 0,1,2,3, ... .  '''
+print(a)
+plt.plot([0,1,2,3,4,5,6,7,8,9])
+plt.show()
 
+print(" ")
+print("Using ro to represent the blue line using dots ")
+plt.plot([0,2,4,6,8,10],'ro')
+plt.show()
 
+print(" ")
+print("Add, x,ylabels,text,grid axis range and title ")
+plt.axis([0,5,0,20])
+plt.title('My first plot',fontsize=20,fontname='Times New Roman')
+#plt.xlabel('Counting',color='gray')
+#plt.ylabel('Square values',color='gray')
+plt.text(1,1.5,'First')
+plt.text(2,4.5,'Second')
+plt.text(3,9.5,'Third')
+plt.text(4,16.5,'Fourth')
+plt.text(1.1,12,r'$y = x^2$',fontsize=20,bbox={'facecolor':'yellow','alpha':0.2})
+plt.grid(True)
+plt.plot([1,2,3,4],[1,4,9,16],'ro')
+plt.savefig('my_chart.png')
+
+```
+**Output**
+
+[Pyplot.ipynb Graphs ](https://github.com/mngugi/Python_Programming-/blob/master/Pyplot.ipynb)
