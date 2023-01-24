@@ -1350,7 +1350,7 @@ The third method demonstrated is row stacking, which is done using the np.row_st
 The fourth method demonstrated is column stacking, which is done using the np.column_stack() function. This function is same as hstack. In the code, the np.column_stack() function is used to stack arr1, arr2, and arr3 horizontally, resulting in a new array d with 1 row and 15 columns.
 
 
-## spliting_arrays.py
+### spliting_arrays.py
 **Code:**
 
 ```python
