@@ -1641,4 +1641,49 @@ This code will only work if the location variable has a valid value, and if the 
 **Map output according to open maps**
 ![image](https://user-images.githubusercontent.com/6685756/215795179-822c88df-46c7-41aa-88e2-8867c7ab2e7e.png)
 
+---
+
+### NLP 
+### Comon_context.py
+**Code:**
+
+```Python
+#The term common_contexts allows us to examine just the contexts that are shared by
+#two or more words, such as monstrous and very. We have to enclose these words by
+#square brackets as well as parentheses, and separate them with a comma:
+
+from nltk.book import*
+
+print("  ")
+print("Common Contexts")
+text2.common_contexts(["monstrous","very"])
+
+print ("Common contexts for nation, terror and god")
+text4.common_contexts(["nation","terror","god"])
+
+```
+This code uses the Natural Language Toolkit (nltk) library in Python to find the common contexts between two or more words in a text. It imports two texts, "text2" and "text4" from the "nltk.book" corpus.
+
+The first call to the "common_contexts" method finds the common contexts between the words "monstrous" and "very" in "text2". The second call finds the common contexts between the words "nation", "terror", and "god" in "text4". The results are displayed in the output.
+
+---
+
+### Count_Vocabulary.py
+**Code:**
+```python 
+#count the words in a text in a variety of useful ways
+# len is used to  length of a text from start to finish, in terms of the words
+#and punctuation symbols that appear.
+from nltk.book import *
+print ("the number of words in Genesis is :")
+l= len(text3)
+print(l)
+
+```
+This code uses the Natural Language Toolkit (nltk) library in Python to count the number of words in the text "text3" from the "nltk.book" corpus.
+
+The built-in "len" function is used to calculate the length of the text, which is the number of tokens (words and punctuation symbols) in the text. The result is stored in the variable "l" and then printed. This way, you can easily obtain the total number of words in a given text.
+
+---
+
 
