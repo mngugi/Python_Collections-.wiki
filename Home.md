@@ -157,6 +157,95 @@ Finally, the code performs some more complex mathematical operations that involv
 
 In Python, the order of operations follows the standard order of operations (PEDMAS or BODMAS). This means that exponentiation is performed before multiplication and division, which are performed before addition and subtraction. Parentheses can be used to specify the order of operations if needed.
 
+```python
+# reusing the same code but in python functions()
+print ( " Addition a =  (1+2) and (ai = -1+2.5) " )
+
+def Addition():
+    a = 1+2
+    ai = -1+2.5
+    print("[Addition Answers: ", a , ",", ai)
+Addition()
+
+print ( " Subtraction b=(31-2) and bi=( -9-9) " )
+#Subtraction examples 
+def Subtraction():
+    b = 31 - 2
+    bi = -9-9
+    print('[Subtraction Answers',  b, ',', bi)
+Subtraction()
+
+#Multiplication
+print ( "Multiply c=(4*20) and ci=( 2.5 * 6.5)" )
+def multiply():
+    c = 4*20
+    ci = 2.5*6.5
+    print('[Multiplication Answers',  c, ',', ci)
+multiply()
+
+print("Floor Division  d = ( 9//2.5 ) and di = (0.75//0.5)")
+#Floor Division examples
+'''
+The floor division operator divides the first number by the second
+number and then rounds down the result to the next lowest integer. 
+'''
+def floor():
+    e = ( 9//2.5 )
+    ei = (0.75//0.5)
+    print('[Floor Answers', e , ',' , ei)
+floor()
+
+# Remainder or Modulo (%) examples
+print("Remainder  f = ( 7%3 ) and fi = (0.8%0.6) ")
+def modulo():
+    f = ( 7%3 )
+    fi = (0.8%0.6)
+    print('[Modulo Answers', f , ',' , fi)
+modulo()
+
+# Exponential examples
+print("Exponential   g = ( 5**4 ) and gi = ( 9 **(1/4))")
+def exponential():
+    g = 5**4 
+    gi = 9 **(1/4)
+    print('[Exponential Answers', g , ',' , gi)
+exponential()
+
+# Combinations PEDMAS or BODMAS
+print ( "Mathematical Combinations h = 5**2 + 4/2 - 10  and hi = 24+6 - (12 -3) + 24**2 / 10" )
+def pedmas():
+    h = 5**2 + 4/2 - 10 
+    hi = 24+6 - (12 -3) + 24**2 / 10
+    print('[PEDMAS or BODMAS Answers', h , ',' , hi,'\n')
+pedmas()
+
+print ( " *************** End ****************" )
+
+```
+
+The code you provided implements the basic mathematical operations such as addition, subtraction, multiplication, floor division, modulo, exponential, and combinations of these operations (PEDMAS or BODMAS). Each operation is defined as a function and can be called independently. When executed, the code will produce the following output:
+
+```python
+
+Addition a =  (1+2) and (ai = -1+2.5) 
+[Addition Answers:  3 , 1.5
+Subtraction b=(31-2) and bi=( -9-9) 
+[Subtraction Answers 29 , -18
+Multiply c=(4*20) and ci=( 2.5 * 6.5)
+[Multiplication Answers 80 , 16.25
+Floor Division  d = ( 9//2.5 ) and di = (0.75//0.5)
+[Floor Answers 3.0 , 1.0
+Remainder  f = ( 7%3 ) and fi = (0.8%0.6) 
+[Modulo Answers 1 , 0.19999999999999973
+Exponential   g = ( 5**4 ) and gi = ( 9 **(1/4))
+[Exponential Answers 625 , 2.080083823051904
+Mathematical Combinations h = 5**2 + 4/2 - 10  and hi = 24+6 - (12 -3) + 24**2 / 10
+[PEDMAS or BODMAS Answers 11.0 , 212.8 
+
+*************** End ****************
+
+```
+
 ---
 
 ### Arithmetic_operations.py
