@@ -157,6 +157,8 @@ Finally, the code performs some more complex mathematical operations that involv
 
 In Python, the order of operations follows the standard order of operations (PEDMAS or BODMAS). This means that exponentiation is performed before multiplication and division, which are performed before addition and subtraction. Parentheses can be used to specify the order of operations if needed.
 
+**Using Functions**
+
 ```python
 # reusing the same code but in python functions()
 print ( " Addition a =  (1+2) and (ai = -1+2.5) " )
@@ -223,7 +225,7 @@ print ( " *************** End ****************" )
 
 ```
 
-The code you provided implements the basic mathematical operations such as addition, subtraction, multiplication, floor division, modulo, exponential, and combinations of these operations (PEDMAS or BODMAS). Each operation is defined as a function and can be called independently. When executed, the code will produce the following output:
+The alternative code provided implements the basic mathematical operations such as addition, subtraction, multiplication, floor division, modulo, exponential, and combinations of these operations (PEDMAS or BODMAS). Each operation is defined as a function and can be called independently. When executed, the code will produce the following output:
 
 ```python
 
