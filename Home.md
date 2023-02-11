@@ -1011,6 +1011,69 @@ The second part of the code is a set called names, which contains six strings. A
 
 The third part of the code is a dictionary called names, which contains six key-value pairs. A dictionary is a collection data type in Python that is unordered, changeable, and indexed. It is written using curly brackets, and it consists of keys and values. The code then uses a for loop to iterate through the dictionary and print out each key-value pair.Overall, this code is a simple program that demonstrates the use of lists, sets, and dictionaries in Python, and how to access and print their elements.
 
+
+### listsIteration.ipynb
+**Code:**
+
+```python
+# Lists and Iteration  
+
+cars = ["Benz", "Toyota","Audi", "BMW", "Renault"]
+for i in cars:
+    print (i)
+print("------------\n")
+for j in cars:
+    if len(j) > 4:
+        print(j)
+print("--------------\n")
+print("Print for loop within the list")
+cars_long= [ i for i in cars if len(i) > 3]
+print(cars_long)
+print("--------------\n")
+print("Contacts for each car:\n")
+car_contact = {"Benz-": "benz@daimler.co", "Toyota-":"toyota@toyota.jp.com","Audi-":"audi@quatro.ge.com", "BMW-":"bmw@bm.ge.com",
+               "Renault-":"renault@renault.fr.com"}
+for k,emails in car_contact.items():
+    print(k,emails)
+
+print ("---End!---")
+
+```
+
+This program defines a list of car names called cars, and then uses for loop to iterate over the list and print each element in the list.
+
+In the first loop, it simply prints the car names. The output will be:
+
+`Benz`
+`Toyota`
+`Audi`
+`BMW`
+`Renault`
+
+In the second loop, it checks the length of each car name and if it is greater than 4 characters, it prints the name. The output will be:
+
+`Toyota`
+`Audi`
+`Renault`
+
+In the next section, it uses list comprehension to create another list called cars_long that contains only the names of the cars which have more than 3 characters. The output will be:
+
+
+Print for loop within the list
+`['Toyota', 'Audi', 'Renault']`
+
+Then, it defines a dictionary called car_contact which contains the contact information of each car company, with the car name as the key and the email as the value. Finally, it uses a for loop and the items() method of the dictionary to iterate over the key-value pairs of the dictionary and print each pair. The output will be:
+
+Contacts for each car:
+
+`Benz- benz@daimler.co`
+`Toyota- toyota@toyota.jp.com`
+`Audi- audi@quatro.ge.com`
+`BMW- bmw@bm.ge.com`
+`Renault- renault@renault.fr.com`
+
+The code ends by printing "---End!---".
+
 ---
 ## tryExcept.py
 **Code:**
