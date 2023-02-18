@@ -2484,3 +2484,21 @@ Sorted text are:
 
 
 ```
+
+---
+
+### comprehensions.py
+**Code:**
+
+```python
+Using range function:
+nines = [x for x in range(100) if x%9 == 0]
+print(nines)
+x_values = [i for i in range(12)]
+print('code uses a list comprehension to generate the list of x values that\n' 
+      'satisfy the equation 9x = [0, 9, 18, 27, 36, 45, 54, 63, 72, 81, 90, 99].',x_values)
+
+
+```
+code will generate the list of x values that satisfy the equation 9x = [0, 9, 18, 27, 36, 45, 54, 63, 72, 81, 90, 99] using a list comprehension with the range() function. The first print statement prints the list of nines which contains all the values of x between 0 and 99 that are divisible by 9. The second print statement prints a string that describes the code, followed by the list of x values that satisfy the equation 9x = [0, 9, 18, 27, 36, 45, 54, 63, 72, 81, 90, 99].
+
