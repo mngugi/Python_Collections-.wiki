@@ -2519,7 +2519,11 @@ map_df = gpd.read_file(fp)
 map_df.head()
 #plotting the map of the shape file preview of the maps without data in it
 map_df.plot()
+
 ```
+**Output**
+[Mappint.ipynb](https://github.com/mngugi/Python_Programming-/blob/master/Mapping.ipynb)
+
 
 This code uses the Python packages pandas, matplotlib, and geopandas to read and plot a shapefile containing district boundaries. Here is a step-by-step explanation of what the code does:
 
