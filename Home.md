@@ -732,6 +732,34 @@ arr[0:5] *=5
 print(arr)
 
 ```
+---
+```
+an algorithm to find the median of a given dataset:
+
+    1. Arrange the dataset in ascending order.
+    2. Check if the number of values in the dataset is odd or even:
+        -If odd, the median is the middle value of the dataset.
+        -If even, the median is the average of the two middle values of the dataset.
+   3. Return the median as the output.
+
+
+```
+Here is the python code
+
+```
+def find_median(dataset):
+    dataset_sorted = sorted(dataset)
+    n = len(dataset_sorted)
+    if n % 2 == 1:
+        median = dataset_sorted[n//2]
+    else:
+        median = (dataset_sorted[n//2 - 1] + dataset_sorted[n//2])/2
+    return median
+
+
+```
+The find_median() function takes a dataset as input, arranges it in ascending order using the sorted() function, checks if the number of values is odd or even using the modulus operator, and returns the median as output.
+
 
 ---
 
