@@ -2708,3 +2708,167 @@ except TypeError:
 ```
 
 This will print a message indicating that an element is not a number, and will also append the string 'Error' to the plus_four list.
+
+---
+### JsonRecap.py
+**Code:**
+```python 
+# python program that gets data from Apples iTunes
+
+import json
+
+aString = '\n\n\n{\n "resultCount":25,\n "results": [\n{"wrapperType":"track", "kind":"podcast", "collectionId":10892}]}'
+print(aString)
+d = json.loads(aString)
+print("------")
+print(type(d))
+print(d.keys())
+print(d['resultCount'])
+
+
+def objects(obj):
+    return json.dumps(obj,sort_keys=True, indent=2)
+j =  {'key1': {'c': True, 'a': 90, '5': 50}, 'key2':{'b': 3, 'c': "yes"}}
+print(j)
+print(objects(j))
+```
+
+---
+
+
+```python 
+import json
+
+aString = '{"resultCount":25,"results":[{"wrapperType":"track","kind":"podcast","collectionId":10892}]}'
+print(aString)
+
+try:
+    d = json.loads(aString)
+except json.JSONDecodeError as e:
+    print(f"Error: {e}")
+
+print("------")
+print(type(d))
+print(d.keys())
+print(d['resultCount'])
+
+
+def objects(obj):
+    return json.dumps(obj, sort_keys=True, indent=2)
+
+j = {'key1': {'c': True, 'a': 90, '5': 50}, 'key2': {'b': 3, 'c': "yes"}}
+print(j)
+print(objects(j))
+
+```
+Python program that uses the json library to parse and manipulate JSON data. Specifically, it defines a JSON string aString, loads it into a dictionary d using the json.loads() function, and prints some information about d. It also defines a function objects() that converts a Python object into a JSON string with pretty formatting.
+
+Here's a brief explanation of what the program does:
+
+The program starts by importing the json library, which provides functions for encoding and decoding JSON data.
+
+The program defines a JSON string aString that contains information about a search result on Apple's iTunes platform. This string is printed to the console using the print() function.
+
+The program uses the json.loads() function to parse the JSON string aString into a Python dictionary d. The try/except block is used to handle any errors that may occur during the parsing process, such as if the JSON string is not valid. If an error occurs, the error message is printed to the console.
+
+The program prints some information about the parsed dictionary d, including its type, keys, and the value associated with the resultCount key.
+
+The program defines a function objects() that takes a Python object as input, converts it to a JSON string using the json.dumps() function with pretty formatting options, and returns the resulting string.
+
+The program creates a Python dictionary j and prints it to the console using the print() function. It then calls the objects() function with the j dictionary as input and prints the resulting JSON string to the console.
+
+Overall, the program demonstrates how to use the json library to parse and manipulate JSON data in Python.
+
+---
+### NestedRecap.ipynb
+
+**Code**
+```python
+# a python program the prints  nested lists of twoWheels, fourWheels and sixWheels Vehicles
+
+
+twoWheels = ['Honda', 'Kawasaki', 'Yamaha']
+fourWheels = ['Toyota', 'Nissan','Ford']
+sixWheels = ['Isuzu','Scania','Actross']
+
+# Nested all the three lists of Automobiles
+
+nestedAutoMobiles = [['Honda', 'Kawasaki', 'Yamaha'],['Toyota', 'Nissan','Ford'],['Isuzu','Scania','Actross'] ]
+nestedAutoMobiles[0].append('TVS')
+nestedAutoMobiles[1].append('Peugot')
+nestedAutoMobiles[2].append('Mitsubishi-Fuso')
+
+print(nestedAutoMobiles[0])
+print (len(nestedAutoMobiles[1]))
+
+#twoWheels.append(['TVS'])
+nestedAutoMobiles.append(['tenWheelers'])
+
+print ('---------')
+for i in twoWheels:
+    print(i)
+
+print('-----------')
+
+for j in nestedAutoMobiles:
+    print(j)
+
+print('-----------')
+
+info = {'personal_data':
+         {'name': 'Lauren',
+          'age': 20,
+          'major': 'Information Science',
+          'physical_features':
+             {'color': {'eye': 'blue',
+                        'hair': 'brown'},
+              'height': "5'8"}
+         },
+       'other':
+         {'favorite_colors': ['purple', 'green', 'blue'],
+          'interested_in': ['social media', 'intellectual property', 'copyright', 'music', 'books']
+         }
+      }
+
+
+print(info)
+
+```
+
+```python 
+twoWheels = ['Honda', 'Kawasaki', 'Yamaha']
+fourWheels = ['Toyota', 'Nissan', 'Ford']
+sixWheels = ['Isuzu', 'Scania', 'Actross']
+
+# Create a nested list that contains the three lists of vehicles
+nestedAutoMobiles = [twoWheels, fourWheels, sixWheels]
+
+# Append new items to each list
+nestedAutoMobiles[0].append('TVS')
+nestedAutoMobiles[1].append('Peugeot')
+nestedAutoMobiles[2].append('Mitsubishi-Fuso')
+
+# Add a new list of vehicles to the nested list
+nestedAutoMobiles.append(['tenWheelers'])
+
+# Print each list separately
+print(nestedAutoMobiles[0])
+print(nestedAutoMobiles[1])
+print(nestedAutoMobiles[2])
+print(nestedAutoMobiles[3])
+
+# Print each item in the twoWheels list separately
+for item in twoWheels:
+    print(item)
+
+# Print each nested list separately
+for sublist in nestedAutoMobiles:
+    print(sublist)
+
+# Access nested data in a dictionary
+print(info['personal_data']['name'])
+print(info['personal_data']['physical_features']['color']['hair'])
+print(info['other']['favorite_colors'][1])
+
+```
+The program already prints the nested lists of twoWheels, fourWheels and sixWheels vehicles. Note that the info dictionary at the end is unrelated to the previous code and was not used. It just shows an example of how to access nested data in a dictionary.
