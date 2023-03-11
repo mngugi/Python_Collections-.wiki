@@ -3985,7 +3985,9 @@ abbrevs_upper = map(transformer, abbrevs)
 abbrevs_upper = map(lambda st: st.upper(), abbrevs)
 print(list(abbrevs_upper))
 
-```The code above demonstrates the use of the map function to apply a function to each element in a list and return a new list of the results.
+```
+
+The code above demonstrates the use of the map function to apply a function to each element in a list and return a new list of the results.
 
 The multiplication function takes a list a_list, creates a new empty list new_list, and iterates through each element in a_list. For each element, it multiplies it by 2 and appends the result to new_list. Finally, it returns new_list.
 
