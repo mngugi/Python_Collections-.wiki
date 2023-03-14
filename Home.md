@@ -4023,3 +4023,74 @@ The out.url statement is used to print out the URL of the request, which is the 
 The out.text statement is used to print out the text content of the response, which is the HTML code of the search results page returned by Google Images. This can be parsed using tools like BeautifulSoup to extract the images or other information from the page.
 
 ---
+### instaLoader.py
+**Code**
+```python
+import instaloader
+import pandas
+import re
+# Creating an instance of the Instaloader class
+bot = instaloader.Instaloader()
+# Loading the profile from an Instagram handle
+profile = instaloader.Profile.from_username(bot.context, 'mngugi7')
+print(profile)
+
+print('----------------------------------------------------------')
+# Creating an instance of the Instaloader class
+bot = instaloader.Instaloader()
+
+# Loading a profile from an Instagram handle
+profile = instaloader.Profile.from_username(bot.context, 'mngugi7')
+print("Username: ", profile.username)
+print("User ID: ", profile.userid)
+print("Number of Posts: ", profile.mediacount)
+print("Followers Count: ", profile.followers)
+print("Following Count: ", profile.followees)
+print("Bio: ", profile.biography)
+print("External URL: ", profile.external_url)
+
+print('---------------------------------------------------------')
+# Creating an instance of Instaloader class
+bot = instaloader.Instaloader()
+profile = instaloader.Profile.from_username(bot.context, "mngugi7")
+print("Username: ", profile.username)
+print("Bio: ", profile.biography)
+emails = re.findall(r"\b[A-Za-z0-9._%+-]+@[A-Za-z0-9.-]+\.[A-Z|a-z]{2,}\b", profile.biography)
+print("Emails extracted from the bio:")
+print(emails)
+
+bot = instaloader.Instaloader()
+bot.login(user="Your_username", passwd="Your_password")
+
+# Loading a profile from an Instagram handle
+profile = instaloader.Profile.from_username(bot.context, 'Your_target_account_insta_handle')
+
+# Retrieving the usernames of all followers
+followers = [follower.username for follower in profile.get_followers()]
+
+# Converting the data to a DataFrame
+followers_df = pd.DataFrame(followers)
+
+# Storing the results in a CSV file
+followers_df.to_csv('followers.csv', index=False)
+
+# Retrieving the usernames of all followings
+followings = [followee.username for followee in profile.get_followees()]
+
+# Converting the data to a DataFrame
+followings_df = pd.DataFrame(followings)
+
+# Storing the results in a CSV file
+followings_df.to_csv('followings.csv', index=False)
+
+```
+
+This Python code uses the Instaloader library to retrieve information from an Instagram profile and extract emails from the profile's bio. It also logs into an Instagram account, retrieves the usernames of followers and followees of a target Instagram profile, and stores the results in CSV files.
+
+The first part of the code loads the profile from an Instagram handle and prints some basic information about the profile, such as the username, user ID, number of posts, followers count, following count, bio, and external URL.
+
+The second part of the code extracts emails from the profile's bio using a regular expression.
+
+The third part of the code logs into an Instagram account, loads a target Instagram profile, retrieves the usernames of its followers and followees, converts the data to DataFrames, and stores the results in CSV files named "followers.csv" and "followings.csv", respectively.
+
+To use this code, you will need to have the Instaloader library installed and replace the placeholders "Your_username" and "Your_password" with your own Instagram account credentials and "Your_target_account_insta_handle" with the handle of the Instagram profile you want to retrieve follower and followee data from.
