@@ -4094,3 +4094,49 @@ The second part of the code extracts emails from the profile's bio using a regul
 The third part of the code logs into an Instagram account, loads a target Instagram profile, retrieves the usernames of its followers and followees, converts the data to DataFrames, and stores the results in CSV files named "followers.csv" and "followings.csv", respectively.
 
 To use this code, you will need to have the Instaloader library installed and replace the placeholders "Your_username" and "Your_password" with your own Instagram account credentials and "Your_target_account_insta_handle" with the handle of the Instagram profile you want to retrieve follower and followee data from.
+---
+### NetworkSockets.py
+**Code**
+
+```python
+import socket
+
+lasocket = socket.socket(socket.AF_INET, socket.SOCK_STREAM)
+lasocket.connect(('<xxxxx.com>', 80))
+
+cmd = 'GET http://<xxxxx.com> HTTP/1.0\r\n\r\n'.encode()
+lasocket.send(cmd)
+
+while True:
+    data = lasocket.recv(512)
+    if (len(data) < 1 ):
+        break
+    print(data.decode(), end='')
+
+lasocket.close()
+```
+This is a Python code snippet that demonstrates how to make a GET request to a web server using the sockets library in Python. Let's go through each line of the code:
+
+    import socket: This line imports the Python sockets library, which provides a low-level interface for network communication.
+
+    lasocket = socket.socket(socket.AF_INET, socket.SOCK_STREAM): This line creates a new socket object using the socket.socket() method. The AF_INET parameter specifies that we want to use IPv4, and the SOCK_STREAM parameter specifies that we want to use the TCP protocol.
+
+    lasocket.connect(('<xxxxx.com>', 80)): This line connects to the web server at the specified IP address and port number. In this case, we are connecting to port 80, which is the default port for HTTP traffic.
+
+    cmd = 'GET http://<xxxxx.com> HTTP/1.0\r\n\r\n'.encode(): This line creates a GET request message that includes the URL of the web page we want to retrieve. The .encode() method is used to convert the string to bytes, which is required for sending the message over the network.
+
+    lasocket.send(cmd): This line sends the GET request message to the web server.
+
+    while True:: This line starts a loop that will continue until the break statement is executed.
+
+    data = lasocket.recv(512): This line reads up to 512 bytes of data from the web server.
+
+    if (len(data) < 1 ):: This line checks if no data was received, which indicates the end of the response message.
+
+    break: This line exits the loop if no data was received.
+
+    print(data.decode(), end=''): This line prints the received data as a string.
+
+    lasocket.close(): This line closes the connection to the web server.
+
+Overall, this code connects to a web server, sends a GET request message, reads and prints the response message until the end of the message is reached, and then closes the connection.
