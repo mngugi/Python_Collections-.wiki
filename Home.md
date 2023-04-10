@@ -4231,6 +4231,7 @@ print(counts): This line prints the final word count dictionary to the console.
 Overall, this code retrieves a text file from a web server, reads the contents of the file, counts the occurrences of each word, and prints the word counts to the console.
 
 ---
+
 ### question1.py
 **Code**
 
@@ -4257,7 +4258,9 @@ The __bool__ method is defined to return True if self.a is the same object as se
 In the given code, an instance c1 of the Compare class is created with arguments [1,2,3] and [1,2,3]. These are two different lists with the same contents, so self.a is self.b returns False. Therefore, when c1.__bool__() is called, it returns False.
 
 Note that it is generally recommended to use the == operator to compare the values of objects, rather than the is operator, which checks if two objects are the same instance. In this case, using == instead of is would make the comparison return True, since the two lists have the same contents.
+
 ---
+
 ### question2.py
 **Code**
 
